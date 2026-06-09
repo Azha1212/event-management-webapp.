@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Horizon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-content">
+        <div class="header-text">
+          <h1>Event Horizon</h1>
+          <p>Interactive Event Management Web App</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="controls-panel">
+        <div class="search-box">
+          <label for="searchInput">Search events</label>
+          <input id="searchInput" type="search" placeholder="Search by name or date" />
+        </div>
+      </section>
+
+      <section class="events-section">
+        <h2>Upcoming Events</h2>
+        <div id="eventsList" class="events-grid"></div>
+      </section>
+
+      <section class="form-section">
+        <h2>Add a New Event</h2>
+        <form id="eventForm" class="event-form">
+          <div class="form-group">
+            <label for="eventName">Event Name</label>
+            <input type="text" id="eventName" name="eventName" required />
+          </div>
+          <div class="form-group">
+            <label for="eventDate">Event Date</label>
+            <input type="date" id="eventDate" name="eventDate" required />
+          </div>
+          <div class="form-group">
+            <label for="eventDescription">Event Description</label>
+            <textarea id="eventDescription" name="eventDescription" rows="4" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Add Event</button>
+            <p id="warningMessage" class="warning-message" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Developed by Azha khan • <span id="currentYear"></span></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
